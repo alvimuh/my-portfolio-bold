@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alvi Muh - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        :root {
+            --color-background: #fafafa;
+            --color-foreground: #0a0a0a;
+            --color-muted: #737373;
+            --color-accent: #171717;
+            --color-border: #e5e5e5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-background);
+            color: var(--color-foreground);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom utilities */
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+</head>
+
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed top-0 left-0 right-0 z-50 bg-[var(--color-background)]/80 backdrop-blur-md border-b border-[var(--color-border)]">
+        <div class="container">
+            <div class="flex items-center justify-between py-6">
+                <a href="#" class="text-lg font-bold tracking-tight">Alvi Muh</a>
+                <ul class="flex items-center gap-8">
+                    <li><a href="#work"
+                            class="text-sm font-medium hover:text-[var(--color-muted)] transition-colors">Work</a></li>
+                    <li><a href="#about"
+                            class="text-sm font-medium hover:text-[var(--color-muted)] transition-colors">About</a></li>
+                    <li><a href="#contact"
+                            class="text-sm font-medium hover:text-[var(--color-muted)] transition-colors">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-20">
+        <div class="container">
+            <div class="max-w-4xl">
+                <p class="text-sm uppercase tracking-wider text-[var(--color-muted)] mb-6">Good afternoon</p>
+                <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold mb-8 leading-none text-balance">
+                    Digital Product Designer
+                </h1>
+                <p class="text-xl md:text-2xl text-[var(--color-muted)] max-w-3xl leading-relaxed text-balance">
+                    I craft meaningful digital experiences that blend thoughtful design with technical understanding.
+                    My work focuses on creating interfaces that are both beautiful and functional.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section id="work" class="py-24">
+        <div class="container">
+            <div class="flex items-center justify-between mb-12">
+                <h2 class="text-sm uppercase tracking-wider text-[var(--color-muted)]">Selected work</h2>
+                <div class="flex gap-4">
+                    <button
+                        class="w-10 h-10 rounded-full border border-[var(--color-border)] flex items-center justify-center hover:bg-[var(--color-accent)] hover:text-white transition-colors">←</button>
+                    <button
+                        class="w-10 h-10 rounded-full border border-[var(--color-border)] flex items-center justify-center hover:bg-[var(--color-accent)] hover:text-white transition-colors">→</button>
+                </div>
+            </div>
+
+            <!-- Project Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <article class="group cursor-pointer">
+                    <div class="aspect-[4/3] bg-[var(--color-accent)] rounded-lg mb-4 overflow-hidden">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Project 1"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Timeline</h3>
+                    <p class="text-[var(--color-muted)] mb-3">Building a seamless path to better cellular health</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Design</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">React</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Framer</span>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="group cursor-pointer">
+                    <div class="aspect-[4/3] bg-[var(--color-accent)] rounded-lg mb-4 overflow-hidden">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Project 2"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Elevate</h3>
+                    <p class="text-[var(--color-muted)] mb-3">A modern approach to property management</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Design</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Next.js</span>
+                        <span
+                            class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">TypeScript</span>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="group cursor-pointer">
+                    <div class="aspect-[4/3] bg-[var(--color-accent)] rounded-lg mb-4 overflow-hidden">
+                        <img src="/placeholder.svg?height=400&width=600" alt="Project 3"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Spatial</h3>
+                    <p class="text-[var(--color-muted)] mb-3">Distilling architectural impact to its essence</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Design</span>
+                        <span
+                            class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">Development</span>
+                        <span class="text-xs px-3 py-1 rounded-full border border-[var(--color-border)]">React</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiments Section -->
+    <section class="py-24 bg-white">
+        <div class="container">
+            <h2 class="text-sm uppercase tracking-wider text-[var(--color-muted)] mb-12">Craft</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Experiment 1 -->
+                <article class="cursor-pointer">
+                    <div
+                        class="aspect-square bg-gray-50 rounded-lg mb-4 overflow-hidden flex items-center justify-center">
+                        <img src="/placeholder.svg?height=400&width=400" alt="Experiment"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-bold mb-1">Fluid superscripts</h3>
+                    <p class="text-sm text-[var(--color-muted)] mb-2">Accomplishing interactive demo</p>
+                    <p class="text-xs text-[var(--color-muted)]">2024</p>
+                </article>
+
+                <!-- Experiment 2 -->
+                <article class="cursor-pointer">
+                    <div
+                        class="aspect-square bg-gray-50 rounded-lg mb-4 overflow-hidden flex items-center justify-center">
+                        <img src="/placeholder.svg?height=400&width=400" alt="Experiment"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-bold mb-1">CSS-Tricks</h3>
+                    <p class="text-sm text-[var(--color-muted)] mb-2">Fluid superscripts and subscripts</p>
+                    <p class="text-xs text-[var(--color-muted)]">2024</p>
+                </article>
+
+                <!-- Experiment 3 -->
+                <article class="cursor-pointer">
+                    <div
+                        class="aspect-square bg-gray-50 rounded-lg mb-4 overflow-hidden flex items-center justify-center">
+                        <img src="/placeholder.svg?height=400&width=400" alt="Experiment"
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-bold mb-1">Fireworks</h3>
+                    <p class="text-sm text-[var(--color-muted)] mb-2">Delete layers and celebrate</p>
+                    <p class="text-xs text-[var(--color-muted)]">2024</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24">
+        <div class="container">
+            <div class="max-w-3xl">
+                <h2 class="text-sm uppercase tracking-wider text-[var(--color-muted)] mb-8">Information</h2>
+                <p class="text-3xl md:text-4xl font-medium leading-relaxed mb-8 text-balance">
+                    I'm an independent digital product designer. While design is my primary focus,
+                    I regularly work with code, believing that understanding the technical foundations
+                    leads to more thoughtful designs.
+                </p>
+                <p class="text-xl text-[var(--color-muted)] leading-relaxed text-balance">
+                    Currently working with forward-thinking companies to create products that make a difference.
+                    I believe in simple solutions to complex problems and in the power of good design to improve
+                    people's lives.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-[var(--color-accent)] text-white">
+        <div class="container">
+            <div class="max-w-3xl">
+                <p class="text-3xl md:text-4xl font-medium leading-relaxed mb-12 text-balance">
+                    If you would like to discuss a project or just say hi, I'm always down to chat.
+                </p>
+                <a href="mailto:hello@youremail.com"
+                    class="inline-block bg-white text-[var(--color-accent)] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                    Contact
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-[var(--color-border)]">
+        <div class="container">
+            <div class="flex flex-col md:flex-row justify-between gap-8">
+                <div>
+                    <p class="text-sm text-[var(--color-muted)] mb-2">Mail</p>
+                    <a href="mailto:hello@youremail.com" class="text-sm hover:underline">hello@youremail.com</a>
+                </div>
+                <div class="flex gap-12">
+                    <div>
+                        <p class="text-sm text-[var(--color-muted)] mb-2">Social</p>
+                        <ul class="space-y-1">
+                            <li><a href="#" class="text-sm hover:underline">LinkedIn</a></li>
+                            <li><a href="#" class="text-sm hover:underline">Instagram</a></li>
+                            <li><a href="#" class="text-sm hover:underline">GitHub</a></li>
+                            <li><a href="#" class="text-sm hover:underline">Dribbble</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="text-sm text-[var(--color-muted)] mb-2">Legal</p>
+                        <ul class="space-y-1">
+                            <li><a href="#" class="text-sm hover:underline">Imprint</a></li>
+                            <li><a href="#" class="text-sm hover:underline">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-[var(--color-border)]">
+                <p class="text-xs text-[var(--color-muted)]">© 2025. Crafted by You.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add active state to navigation on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-foreground');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('text-foreground');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
